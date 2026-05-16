@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>10 - Emerald Journey</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+
+
+        body{
+            margin:0;
+            padding:0;
+            font-family:Arial, sans-serif;
+
+            background:linear-gradient(
+                135deg,
+                #006400,
+                #00aa55,
+                #7CFC00
+            );
+
+            min-height:100vh;
+        }
+
+
+        .navbar-custom{
+            background:purple;
+            box-shadow:0 0 15px rgba(128,0,128,0.8);
+        }
+
+        .navbar-brand{
+            color:white !important;
+            font-size:1.5rem;
+            font-weight:bold;
+            text-shadow:0 0 8px white;
+        }
+
+        .nav-link{
+            color:white !important;
+            margin-left:10px;
+            transition:0.3s;
+            font-weight:bold;
+        }
+
+        .nav-link:hover{
+            color:cyan !important;
+            text-shadow:0 0 10px cyan;
+        }
+
+
+        .main-title{
+            text-align:center;
+            color:white;
+            font-size:3rem;
+            font-weight:bold;
+            margin-top:50px;
+            margin-bottom:50px;
+
+            text-shadow:0 0 15px rgba(255,255,255,0.7);
+        }
+
+
+        .gallery-container{
+            width:90%;
+            margin:auto;
+
+            display:grid;
+
+            grid-template-columns:
+                repeat(auto-fit, minmax(250px, 1fr));
+
+            gap:25px;
+
+            padding-bottom:50px;
+        }
+
+
+        .gallery-card{
+            background:white;
+            border-radius:20px;
+            overflow:hidden;
+
+            transition:0.4s ease;
+
+            box-shadow:0 0 15px rgba(0,0,0,0.3);
+        }
+
+
+        .gallery-card:hover{
+            transform:
+                translateY(-10px)
+                scale(1.03);
+
+            box-shadow:
+                0 0 25px #7CFC00,
+                0 0 40px #00ff88;
+        }
+
+
+        .gallery-card img{
+            width:100%;
+            height:260px;
+            object-fit:cover;
+
+            transition:0.4s ease;
+        }
+
+        .gallery-card:hover img{
+            transform:scale(1.08);
+        }
+
+
+        .card-body{
+            padding:20px;
+            text-align:center;
+        }
+
+        .card-title{
+            font-size:1.4rem;
+            font-weight:bold;
+            color:#006400;
+        }
+
+        .card-text{
+            color:#555;
+        }
+
+
+        footer{
+            text-align:center;
+            padding:20px;
+            color:white;
+            font-weight:bold;
+
+            background:rgba(0,0,0,0.25);
+
+            backdrop-filter:blur(5px);
+        }
+
+    </style>
+</head>
+
+<body>
+
+
+    <nav class="navbar navbar-expand-lg navbar-custom">
+
+        <div class="container-fluid">
+
+            <a class="navbar-brand" href="index.html">
+                10 - Emerald
+            </a>
+
+            <button
+                class="navbar-toggler bg-light"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav"
+            >
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            Home
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="list.html">
+                            Student List
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="projects.html">
+                            Projects
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <h1 class="main-title">
+        Highlights of Our 10 - Emerald Journey
+    </h1>
+
+
+    <div class="gallery-container">
+
+        <div class="gallery-card">
+
+            <img src="camp.png" alt="Camping Event">
+
+            <div class="card-body">
+
+                <h3 class="card-title">
+                    Camping Adventure
+                </h3>
+
+                <p class="card-text">
+                    Outdoor activities and unforgettable memories.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="gallery-card">
+
+            <img src="cat.png" alt="Cat Event">
+
+            <div class="card-body">
+
+                <h3 class="card-title">
+                    CAT Skills Test
+                </h3>
+
+                <p class="card-text">
+                    The time we impressed our captains.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="gallery-card">
+
+            <img src="food.png" alt="Food Event">
+
+            <div class="card-body">
+
+                <h3 class="card-title">
+                    Food Festival
+                </h3>
+
+                <p class="card-text">
+                    Delicious snacks and class bonding time.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="gallery-card">
+
+            <img src="intrams.png" alt="Intramurals">
+
+            <div class="card-body">
+
+                <h3 class="card-title">
+                    Intramurals 2026
+                </h3>
+
+                <p class="card-text">
+                    Team spirit and exciting sports competitions.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="gallery-card">
+
+            <img src="party.png" alt="Party">
+
+            <div class="card-body">
+
+                <h3 class="card-title">
+                    Class Celebration
+                </h3>
+
+                <p class="card-text">
+                    Celebrating achievements and friendship together.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <footer>
+        © 2025-2026 10 - Emerald. All rights reserved.
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
